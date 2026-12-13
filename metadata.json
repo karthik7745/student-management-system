@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook University Student Management System",
+  "description": "Centralized academic operations platform for managing student records, faculty, subjects, attendance, examination marks, and institutional analytics with role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
